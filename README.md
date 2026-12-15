@@ -24,7 +24,7 @@ precioBase (`double`)
 
 Tipos (Clases hija):
 
-**Computador**:
+**Laptop**:
 memoriaRam (`int`, rango: 4 a 64)
 procesador (`String`, lista cerrada: "Intel i5", "Intel i7", "AMD Ryzen 5", "AMD Ryzen 7")
 
