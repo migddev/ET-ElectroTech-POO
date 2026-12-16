@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>cl.duoc</groupId>
-    <artifactId>electrotech</artifactId>
+    <artifactId>transversal</artifactId>
     <version>1.0</version>
     <name>ElectroTech</name>
 
@@ -48,7 +48,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <mainClass>cl.duoc.electrotech.App</mainClass>
+                    <mainClass>cl.duoc.transversal.App</mainClass>
                 </configuration>
             </plugin>
         </plugins>
