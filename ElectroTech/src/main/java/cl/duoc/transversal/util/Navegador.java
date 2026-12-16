@@ -47,9 +47,3 @@ public final class Navegador {
         return loader.getController();
     }
 }
-
-/**
- * TODO:
- * Controller
- * DAO
- **/

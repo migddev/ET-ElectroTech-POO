@@ -1,6 +1,6 @@
 package cl.duoc.transversal;
 
-import cl.duoc.electrotech.util.Navegador;
+import cl.duoc.transversal.util.Navegador;
 import javafx.application.Application;
 import javafx.stage.Stage;
 
